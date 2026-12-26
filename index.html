@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Vaibhav Gaur's graphic design portfolio.">
+    <title>Craftiq — Graphic Design Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main aria-label="Craftiq graphic design portfolio">
+      <section class="page" id="intro" aria-label="Introduction">
+        <img src="1.png" alt="Craftiq graphic design portfolio introduction">
+        <a class="hotspot hero-link" href="#portfolio" aria-label="Skip to portfolio"></a>
+      </section>
+
+      <section class="page" id="bio" aria-label="Bio and services">
+        <img src="2.png" alt="Designer bio and graphic design services" loading="lazy">
+      </section>
+
+      <section class="page" id="about" aria-label="About the designer">
+        <img src="3.png" alt="About me and why I chose graphic design" loading="lazy">
+      </section>
+
+      <section class="page" id="portfolio" aria-label="Featured portfolio designs">
+        <img src="4.png" alt="Featured graphic design portfolio projects" loading="lazy">
+        <button class="hotspot project-link" type="button" data-project="0" aria-label="View Sweet Gift Box design"></button>
+        <button class="hotspot project-link" type="button" data-project="1" aria-label="View travel vlog design"></button>
+        <button class="hotspot project-link" type="button" data-project="2" aria-label="View Deviram Diwali design"></button>
+        <button class="hotspot project-link" type="button" data-project="3" aria-label="View Deviram Diwali greeting design"></button>
+      </section>
+
+      <section class="page" id="more-designs" aria-label="More portfolio designs">
+        <img src="5.png" alt="More portfolio designs" loading="lazy">
+        <button class="hotspot project-link" type="button" data-project="4" aria-label="View special Diwali offers design"></button>
+        <button class="hotspot project-link" type="button" data-project="5" aria-label="View additional design 2"></button>
+        <button class="hotspot project-link" type="button" data-project="6" aria-label="View additional design 3"></button>
+        <button class="hotspot project-link" type="button" data-project="7" aria-label="View additional design 4"></button>
+      </section>
+
+      <section class="page" id="skills" aria-label="Design skills and tools">
+        <img src="6.png" alt="Design skills, tools, and Craftiq logo" loading="lazy">
+      </section>
+
+      <section class="page" id="contact" aria-label="Contact details">
+        <img src="7.png" alt="Contact details for Vaibhav Gaur" loading="lazy">
+        <a class="hotspot contact-link phone-link" href="tel:9458759806" aria-label="Call 9458759806"></a>
+        <a class="hotspot contact-link email-link" href="mailto:vaibhavgaur549@gmail.com" aria-label="Email vaibhavgaur549@gmail.com"></a>
+        <a class="hotspot contact-link linkedin-link" href="https://www.linkedin.com/in/vaibhav-gaur-5658852a1/" target="_blank" rel="noopener noreferrer" aria-label="Open Vaibhav Gaur's LinkedIn profile"></a>
+        <a class="hotspot contact-link instagram-link" href="https://www.instagram.com/vaibhav_gaur.17/" target="_blank" rel="noopener noreferrer" aria-label="Open vaibhav_gaur.17 on Instagram"></a>
+        <nav class="contact-actions" aria-label="Contact Vaibhav">
+          <a href="tel:9458759806">Call: 9458759806</a>
+          <a href="mailto:vaibhavgaur549@gmail.com">Email Vaibhav</a>
+          <a href="https://www.linkedin.com/in/vaibhav-gaur-5658852a1/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.instagram.com/vaibhav_gaur.17/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+      </section>
+    </main>
+
+    <dialog class="project-dialog" aria-labelledby="project-title">
+      <button class="dialog-close" type="button" aria-label="Close project preview">×</button>
+      <div class="project-preview" aria-hidden="true"></div>
+      <div class="dialog-copy">
+        <p class="eyebrow">CRAFTIQ PORTFOLIO</p>
+        <h2 id="project-title"></h2>
+        <p class="project-description">A selected design from the portfolio. Close this preview to continue browsing.</p>
+        <button class="dialog-done" type="button">Back to portfolio</button>
+      </div>
+    </dialog>
+  </body>
+</html>
